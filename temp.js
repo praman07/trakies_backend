@@ -1,5 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import Geolocation from 'react-native-geolocation-service';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const CheckLocation = () => {
   const [userLocation, setUserLocation] = useState(null);
